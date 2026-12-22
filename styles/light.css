@@ -5,25 +5,31 @@
 */
 
 :root.theme-light {
-  --title-color: #FFC2E6;
+  --title-color: #ffc2e6;
   --paragraph-text-color: #353430;
   --bg-image: url(../images/cover-image-light.png);
   --text-color: #353430;
-  --accent-color: #FF8DCB;
-  --btn-color: #FF8DCB;
+  --accent-color: #ff8dcb;
+  --btn-color: #ff8dcb;
   --border-button: rgba(53, 52, 48, 0.4);
   --rec-display: none;
+  --bg-color: #fff;
 }
 
 @media(prefers-color-scheme: light) {
   :root {
-  --title-color: #FFC2E6;
+  --title-color: #ffc2e6;
   --paragraph-text-color: #353430;
   --bg-image: url(../images/cover-image-light.png);
   --text-color: #353430;
-  --accent-color: #FF8DCB;
-  --btn-color: #FF8DCB;
+  --accent-color: #ff8dcb;
+  --btn-color: #ff8dcb;
   --border-button: rgba(53, 52, 48, 0.4);
   --rec-display: none;
+  --bg-color: #fff
+  ;
   }
 }
+
+
+
