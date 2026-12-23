@@ -36,7 +36,7 @@
   border: none;
   padding: 0 13px;
   color: var(--btn-color);
-  font-family: var(--font), sans-serif;
+  font-family: var(--font), monospace;
   font-size: var(--font-size);
   background: transparent;
 }
@@ -61,7 +61,7 @@
 
 .header_title {
   color: var(--title-color);
-  font-family: var(--font);
+  font-family: var(--font), monospace;
   font-weight: 700;
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   line-height: 83%;
@@ -273,7 +273,7 @@
 
 .footer_title {
   color: var(--title-color);
-  font-family: var(--font);
+  font-family: var(--font), monospace;
   font-weight: 700;
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   line-height: 83%;
